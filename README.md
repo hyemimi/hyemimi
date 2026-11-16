@@ -5,7 +5,6 @@
 
   - **Nuvilab Frontend Engineer Intern** | 2025.10.13 ~ 2026.04.13
   - **Nineright Frontend Engineer Intern** | 2023.06.22 ~ 2023.08.31
-  - **Kyunghee University Computer Engineering** | 2021.03 ~ 2026.08
 
   ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?&logo=javascript&logoColor=black)
    ![React](https://img.shields.io/badge/React-20232A?&logo=react&logoColor=61DAFB)
@@ -28,5 +27,5 @@
   - 2026 오픈소스 컨트리뷰션 아카데미 - Node.js 대상 (과학기술정보통신부장관상) 🏆 | 2026.12.02
   - 2025 오픈소스 컨트리뷰션 아카데미 - Githru Vscode Extension 우수상 (정보통신산업진흥원장상) 🏆 | 2025.11.07
   - 독일 자를란트 대학 캡스톤 디자인 1st prize 🏆 | 2024.06 ~ 2024.07
-  - 대학 연합 해커톤(KHUTHON) 최우수상 🏆 | 2024.05
-  - 경희대학교 IT 동아리 공모전 최우수상 🏆 | 2022.06 ~ 2022.08
+  - 대학 연합 해커톤 최우수상 🏆 | 2024.05
+  - IT 동아리 공모전 최우수상 🏆 | 2022.06 ~ 2022.08
