@@ -2,8 +2,6 @@
 # 이혜미 HYEMI LEE 
 > ### __*Where there’s a will, there’s a way*__ 뜻이 있는 곳에 길이 있다
 
-돌덩이처럼 쉽게 흔들리지 않고, 어려운 상황에서도 차분하게 해결책을 찾아 나아갑니다.
-
 ## Careers
 
 - **Koh Young Technology | Software Engineer**
