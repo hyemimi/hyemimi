@@ -4,7 +4,6 @@
 
 ## Careers
 
-- **Koh Young Technology | Software Engineer**
 - **Nuvilab | Frontend Engineer Intern** (2025.10 – 2026.04)
 - **Nineright | Frontend Engineer Intern** (2023.06 – 2023.08)
 
